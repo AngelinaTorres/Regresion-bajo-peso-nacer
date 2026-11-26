@@ -1,0 +1,248 @@
+---
+title: "Regresión Logistica y Regresión de Poisson"
+author: "Angelina Torres"
+format: html
+editor: visual
+---
+
+# Cargar e instalar paquetes
+
+```{r}
+library(tidyverse)
+library(here)
+library(rio)
+library(gtsummary)
+library(car)
+```
+
+## Cargando los datos
+
+```{r}
+bajo_peso_procesado <- import(here("data", "bajo_peso_procesado.csv"))
+```
+
+```{r}
+bajo_peso <- import(here("data", "bajo_peso_procesado.csv"))
+```
+
+## Sobre los datos para esta práctica
+
+El dataset `bajo_peso_procesado` incluye información de 189 recién nacidos y sus madres. Contiene datos sobre el desenlace al nacer (`bajo_peso`: Sí o No), así como otras variables relevantes como la edad de la madre (`edad_madre`), el peso materno (`peso_madre`), el hábito de fumar (`fuma_factor`), el número de visitas médicas (`visitas_medicas`) y el peso al nacer en gramos (`peso_nacer`), entre otras.
+
+# 1 Regresión logística binaria
+
+La regresión logística binaria es similar a la regresión lineal en el sentido de que modela un desenlace (variable dependiente) en función de uno o más predictores. Sin embargo, la principal diferencia es que en la regresión logística el desenlace debe ser dicotómico: es decir, una variable que solo toma dos posibles valores. La regresión logística nos permite responder preguntas como:
+
+- ¿Cuál es la asociación entre la presencia de bajo peso al nacer y la edad de la madre?
+
+<!-- -->
+
+- ¿Existe relación entre la presencia de bajo peso al nacer y el hábito de fumar materno?
+
+Al igual que en la regresión lineal, la regresión logística permite comprobar la hipótesis nula (no hay asociación), estimar la magnitud de la asociación (usando Odds Ratio) y calcular su intervalo de confianza al 95%.
+
+## 1.1 Aspectos básicos para la interpretación la regresión logística
+
+¿Qué son los odds (posibilidades)?
+
+Si 𝑝 es la probabilidad de que ocurra un evento (por ejemplo, muerte), entonces los odds (posibilidades) son el cociente 𝑝/1−𝑝, es decir, la razón entre la probabilidad de que ocurra el evento y la probabilidad de que no ocurra. En medicina, comúnmente se trabaja con el logaritmo natural de los odds, conocido como log-odds o logit. Por ejemplo, si un evento tiene una probabilidad del 75%, sus odds son 0.75/0.25=3, lo que se lee como "3 a 1".
+
+Otro ejemplo: en una reunión de cinco personas (incluyéndote), cada una escribe su nombre para un sorteo. Tu probabilidad de ganar es 1/5 = 0.20, pero los odds de ganar son 1 a 4 (0.25), porque hay un papel con tu nombre y cuatro sin él; una oportunidad de ganar y cuatro de perder.
+
+Entonces, existe una relación directa entre odds y probabilidad, pero expresan lo mismo en diferentes escalas. Los odds son mayores que 1 si, y solo si, la probabilidad es mayor que 0.5; son menores que 1 si la probabilidad es menor que 0.5; y son exactamente 1 cuando la probabilidad es 0.5.
+
+En estudios con modelos de regresión logística para analizar asociaciones, reportamos los odds ratios (OR), que comparan los odds entre grupos.
+
+¿Qué son los Odds Ratio (OR)?
+
+Un *odds ratio* (OR) compara las *odds* (posibilidades) de que ocurra un evento entre dos grupos diferentes. Por ejemplo, supongamos que la probabilidad de enfermedad es 0.35 en hombres y 0.25 en mujeres. Entonces, el OR sería:
+
+$$\frac{0.35}{1 - 0.35} \div \frac{0.25}{1 - 0.25} = \frac{0.35}{0.65} \div \frac{0.25}{0.75} = 0.538 \div 0.333 = 1.62$$
+
+Un OR mayor que 1 (o menor que 1) implica una asociación positiva (o negativa) entre un predictor continuo y el desenlace. Un OR de 1 implica que no hay asociación. Finalmente, como lo mostrado aquí, la medida de OR tiene dirección e intensidad. A esto lo conocemos como una medida de efecto. OR es una de las varias que son usadas para reportar estudios en epidemiología.
+
+## 1.1 El problema en este ejercicio
+
+El desenlace de interés para este ejercicio es la variable **bajo peso al nacer** (en el dataset, `bajo_peso`). Evaluaremos la relación entre la presencia de bajo peso al nacer y el hábito de fumar materno (`fuma_factor`) en el conjunto de datos de lactantes.
+
+## 1.2 Estimando OR usando regresión logística para un predictor categórico
+
+Antes de estimar el OR usando regresión logística, debemos convertir la variable `fuma_factor` a factor (variable categórica en R). Además, establecemos el nivel `"No Fumadora"` como referencia, para así estimar el OR comparando madres que fuman frente a aquellas no fumadoras. Hacemos lo mismo con la variable desenlace (`bajo_peso`), de modo que `"No"` sea la categoría de referencia y `"Sí"` sea considerado el evento (bajo peso al nacer).
+
+```{r}
+bajo_peso_procesado <- bajo_peso_procesado |> 
+  mutate(fuma_factor = relevel(as.factor(fuma_factor), ref = "No Fumadora"),
+         bajo_peso = relevel(as.factor(bajo_peso), ref = "No"))
+```
+
+A continuación, usamos la función `glm()`, general linear model, con el argumento family = binomial para ajustar una regresión logística y `summary()` para ver los resultados.
+
+```{r}
+regre_log <- glm(bajo_peso ~ fuma_factor,
+                 family = binomial, 
+                 data = bajo_peso_procesado)
+
+summary(regre_log)
+```
+
+El coeficiente de regresión para `fuma_factorFumadora` (0.7041) representa el logaritmo del OR para presentar bajo peso al nacer, comparando a las madres fumadoras con las no fumadoras.
+
+Para obtener el OR en sí (como usualmente se reporta en los estudios), exponenciamos el coeficiente usando la función exp()
+
+```{r}
+exp(coef(regre_log)[-1]) # [-1] elimina la primera fila, al intercepto.
+```
+
+Usamos la función `confint()` para calcular los intervalos de confianza (IC) al 95% para el coeficientes de regresión, y exponenciamos estos valores para obtener los IC del 95% para los OR.
+
+```{r}
+exp(confint(regre_log))[-1, , drop=F]
+```
+
+En este ejemplo, el predictor categórico tenía solo dos niveles (Si y No), por lo que se obtiene el valor p que prueba su asociación con el desenlace (bajo peso al nacer) a partir de la tabla de coeficientes de la regresión ($p = 0.0276$).
+
+Las madres fumadoras tienen significativamente mayores odds de presentar un recién nacido con bajo peso en comparación con las madres no fumadoras (OR = 2.02; IC 95% = 1.08, 3.80; p = 0.0276). Específicamente, tienen aproximadamente 102% más odds de presentar el desenlace.
+
+## 1.4 Estimando OR usando regresión logística para un predictor numérico
+
+Usando el mismo dataset, la siguiente pregunta que intentaremos responder usando regresión logística es: **¿Cuál es la asociación entre la presencia de bajo peso al nacer y la edad de la madre?**
+
+## 1.6 Ajustamos el modelo
+
+```{r}
+regre_log_1 <- glm(bajo_peso ~ edad_madre, family = binomial, data = bajo_peso_procesado)
+
+summary(regre_log_1)$coef
+```
+
+El coeficiente de regresión para la edad (**`-0.0512`**) indica cuánto cambia el logaritmo de las odds de presentar bajo peso al nacer por cada aumento de un año en la edad de la madre. Si convertimos esto a un OR exponenciándolo, obtenemos:
+
+```{r}
+exp(coef(regre_log_1)[-1])
+```
+
+Finalmente, calcula un intervalo de confianza del 95% para el OR usando `confint()` y exponenciando los resultados.
+
+```{r}
+exp(confint(regre_log_1)[-1,])
+```
+
+## 1.7 Interpretando el resultado
+
+Para este modelo univariado, el Odds Ratio es de $OR = 0.95$ (IC 95%: $0.89 - 1.01$, $p = 0.105$). Dado que el intervalo de confianza incluye el valor 1 y el valor $p$ es mayor a 0.05, la asociación entre la edad de la madre y el bajo peso al nacer no es estadísticamente significativa en este análisis univariado.
+
+## 1.8 Cómo reportar los resultados de una regresión logística para un reporte científico.
+
+Aquí usamos funciones que ya hemos empleado en sesiones anteriores. tbl_uvregression() es la función que permite producir tablas con resultados de la regresión logística. Como argumento incluye el tipo de regresión, variables y otras especificaciones.
+
+```{r}
+theme_gtsummary_language(language = "es")
+```
+
+```{r}
+tabla_reg_log <- bajo_peso_procesado |>
+  tbl_uvregression(
+    include = c(edad_madre, fuma_factor),
+    y = bajo_peso,
+    method = glm,
+    method.args = list(family = binomial),
+    exponentiate = TRUE,
+    conf.int = TRUE,
+    hide_n = TRUE,
+    add_estimate_to_reference_rows = FALSE,
+    pvalue_fun = ~ style_pvalue(.x, digits = 3),
+    estimate_fun = ~ style_number(.x, digits = 2),
+    label = list(
+      edad_madre ~ "Edad de la madre",
+      fuma_factor ~ "Hábito de fumar"
+    )
+  ) |>
+  bold_labels() |>
+  bold_p(t = 0.05) |>
+  modify_header(estimate = "**OR no ajustado**", p.value = "**valor p**")
+
+```
+
+Imprime la tabla
+
+```{r}
+tabla_reg_log
+```
+
+## 2 Regresión de Poisson
+
+Usando la regresión de Poisson, podemos evaluar: **La relación entre el número de visitas médicas en el primer trimestre y factores sociodemográficos o clínicos (como el hábito de fumar y la edad de la madre).**
+
+## 2.1 Sobre los datos para esta práctica
+
+El dataset `bajo_peso_procesado` incluye información de 189 recién nacidos y sus madres. El dataset incluye variables relevantes como: - `visitas_medicas`: Número de visitas médicas durante el primer trimestre (conteo). - `edad_madre`: Edad de la madre en años (numérica). - `fuma_factor`: Hábito de fumar de la madre (categórica).
+
+## 2.2 El problema en este ejercicio
+
+Usando regresión de Poisson evaluaremos la relación entre el número de visitas médicas (`visitas_medicas`) y los factores asociados como el hábito de fumar (`fuma_factor`) y la edad de la madre (`edad_madre`).
+
+## 2.3 Ajustamos modelos de regresión de Poisson
+
+Ahora, ajustamos modelos de regresión de Poisson para las 3 variables predictoras usando la función glm(). Seguido a esto, usamos summary() para ver los resultados.
+
+**Para la variable hábito de fumar (`fuma_factor`)**
+
+```{r}
+reg_poisson1 = glm(visitas_medicas ~ fuma_factor, data = bajo_peso_procesado, family = "poisson")
+summary(reg_poisson1)
+```
+
+**Para la variable edad de la madre (`edad_madre`)**
+
+```{r}
+reg_poisson2 = glm(visitas_medicas ~ edad_madre, data = bajo_peso_procesado, family = "poisson")
+summary(reg_poisson2)
+```
+
+**Para la variable peso de la madre (`peso_madre`)**
+
+```{r}
+reg_poisson2 = glm(visitas_medicas ~ peso_madre, data = bajo_peso_procesado, family = "poisson")
+summary(reg_poisson2)
+```
+
+A partir de los resultados que se muestran en la sección de Coeficientes, las variables **edad de la madre** y **peso de la madre** muestran una asociación estadísticamente significativa con el número de visitas médicas ($p < 0.05$), mientras que el hábito de fumar no presenta significancia estadística en este análisis univariado de Poisson.
+
+## 2.4 Cómo interpretar y reportar los resultados de una regresión de Poisson
+
+Como en la sección anterior, usamos tbl_regression() para generar una tabla con los resultados. Aquí, para la interpretación, exponenciamos los coeficientes para obtener la razón de tasas de incidencia (IRR).
+
+```{r}
+tabla_reg_poisson <- bajo_peso_procesado |>
+  tbl_uvregression(
+    include = c(edad_madre, fuma_factor),
+    y = visitas_medicas,
+    method = glm,
+    method.args = list(family = poisson),
+    exponentiate = TRUE,
+    conf.int = TRUE,
+    hide_n = TRUE,
+    add_estimate_to_reference_rows = FALSE,
+    pvalue_fun = ~ style_pvalue(.x, digits = 3),
+    estimate_fun = ~ style_number(.x, digits = 2),
+    label = list(
+      edad_madre ~ "Edad de la madre",
+      fuma_factor ~ "Hábito de fumar"
+    )
+  ) |>
+  bold_labels() |>
+  bold_p(t = 0.05) |>
+  modify_header(estimate = "**IRR no ajustado**", p.value = "**valor p**")
+```
+
+Imprime la tabla
+
+```{r}
+tabla_reg_poisson
+```
+
+Basándonos en esta tabla, podemos interpretar los resultados de la siguiente manera:
+
+- **Por cada año adicional en la edad de la madre, la tasa de visitas médicas aumenta un 5% (IRR = 1.05; IC 95%: 1.02, 1.08;** $p < 0.001$).
+
+- **Las madres fumadoras no muestran una diferencia estadísticamente significativa en la tasa de visitas médicas en comparación con las no fumadoras (IRR = 0.93; IC 95%: 0.66, 1.28;** $p = 0.648$).

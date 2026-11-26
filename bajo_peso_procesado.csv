@@ -1,0 +1,190 @@
+bajo_peso,edad_madre,peso_madre,raza,fuma,partos_prematuros,hipertension,irritabilidad_utero,visitas_medicas,peso_nacer,fuma_factor,grupo_edad,peso_nacer_kg
+No,19,182,Afroamericana,No,0,No,Sí,0,2523,No Fumadora,< 20 años,2.52
+No,33,155,Otra,No,0,No,No,3,2551,No Fumadora,>= 30 años,2.55
+No,20,105,Blanca,Sí,0,No,No,1,2557,Fumadora,20-29 años,2.56
+No,21,108,Blanca,Sí,0,No,Sí,2,2594,Fumadora,20-29 años,2.59
+No,18,107,Blanca,Sí,0,No,Sí,0,2600,Fumadora,< 20 años,2.6
+No,21,124,Otra,No,0,No,No,0,2622,No Fumadora,20-29 años,2.62
+No,22,118,Blanca,No,0,No,No,1,2637,No Fumadora,20-29 años,2.64
+No,17,103,Otra,No,0,No,No,1,2637,No Fumadora,< 20 años,2.64
+No,29,123,Blanca,Sí,0,No,No,1,2663,Fumadora,20-29 años,2.66
+No,26,113,Blanca,Sí,0,No,No,0,2665,Fumadora,20-29 años,2.66
+No,19,95,Otra,No,0,No,No,0,2722,No Fumadora,< 20 años,2.72
+No,19,150,Otra,No,0,No,No,1,2733,No Fumadora,< 20 años,2.73
+No,22,95,Otra,No,0,Sí,No,0,2751,No Fumadora,20-29 años,2.75
+No,30,107,Otra,No,1,No,Sí,2,2750,No Fumadora,>= 30 años,2.75
+No,18,100,Blanca,Sí,0,No,No,0,2769,Fumadora,< 20 años,2.77
+No,18,100,Blanca,Sí,0,No,No,0,2769,Fumadora,< 20 años,2.77
+No,15,98,Afroamericana,No,0,No,No,0,2778,No Fumadora,< 20 años,2.78
+No,25,118,Blanca,Sí,0,No,No,3,2782,Fumadora,20-29 años,2.78
+No,20,120,Otra,No,0,No,Sí,0,2807,No Fumadora,20-29 años,2.81
+No,28,120,Blanca,Sí,0,No,No,1,2821,Fumadora,20-29 años,2.82
+No,32,121,Otra,No,0,No,No,2,2835,No Fumadora,>= 30 años,2.84
+No,31,100,Blanca,No,0,No,Sí,3,2835,No Fumadora,>= 30 años,2.84
+No,36,202,Blanca,No,0,No,No,1,2836,No Fumadora,>= 30 años,2.84
+No,28,120,Otra,No,0,No,No,0,2863,No Fumadora,20-29 años,2.86
+No,25,120,Otra,No,0,No,Sí,2,2877,No Fumadora,20-29 años,2.88
+No,28,167,Blanca,No,0,No,No,0,2877,No Fumadora,20-29 años,2.88
+No,17,122,Blanca,Sí,0,No,No,0,2906,Fumadora,< 20 años,2.91
+No,29,150,Blanca,No,0,No,No,2,2920,No Fumadora,20-29 años,2.92
+No,26,168,Afroamericana,Sí,0,No,No,0,2920,Fumadora,20-29 años,2.92
+No,17,113,Afroamericana,No,0,No,No,1,2920,No Fumadora,< 20 años,2.92
+No,17,113,Afroamericana,No,0,No,No,1,2920,No Fumadora,< 20 años,2.92
+No,24,90,Blanca,Sí,1,No,No,1,2948,Fumadora,20-29 años,2.95
+No,35,121,Afroamericana,Sí,1,No,No,1,2948,Fumadora,>= 30 años,2.95
+No,25,155,Blanca,No,0,No,No,1,2977,No Fumadora,20-29 años,2.98
+No,25,125,Afroamericana,No,0,No,No,0,2977,No Fumadora,20-29 años,2.98
+No,29,140,Blanca,Sí,0,No,No,2,2977,Fumadora,20-29 años,2.98
+No,19,138,Blanca,Sí,0,No,No,2,2977,Fumadora,< 20 años,2.98
+No,27,124,Blanca,Sí,0,No,No,0,2922,Fumadora,20-29 años,2.92
+No,31,215,Blanca,Sí,0,No,No,2,3005,Fumadora,>= 30 años,3
+No,33,109,Blanca,Sí,0,No,No,1,3033,Fumadora,>= 30 años,3.03
+No,21,185,Afroamericana,Sí,0,No,No,2,3042,Fumadora,20-29 años,3.04
+No,19,189,Blanca,No,0,No,No,2,3062,No Fumadora,< 20 años,3.06
+No,23,130,Afroamericana,No,0,No,No,1,3062,No Fumadora,20-29 años,3.06
+No,21,160,Blanca,No,0,No,No,0,3062,No Fumadora,20-29 años,3.06
+No,18,90,Blanca,Sí,0,No,Sí,0,3062,Fumadora,< 20 años,3.06
+No,18,90,Blanca,Sí,0,No,Sí,0,3062,Fumadora,< 20 años,3.06
+No,32,132,Blanca,No,0,No,No,4,3080,No Fumadora,>= 30 años,3.08
+No,19,132,Otra,No,0,No,No,0,3090,No Fumadora,< 20 años,3.09
+No,24,115,Blanca,No,0,No,No,2,3090,No Fumadora,20-29 años,3.09
+No,22,85,Otra,Sí,0,No,No,0,3090,Fumadora,20-29 años,3.09
+No,22,120,Blanca,No,0,Sí,No,1,3100,No Fumadora,20-29 años,3.1
+No,23,128,Otra,No,0,No,No,0,3104,No Fumadora,20-29 años,3.1
+No,22,130,Blanca,Sí,0,No,No,0,3132,Fumadora,20-29 años,3.13
+No,30,95,Blanca,Sí,0,No,No,2,3147,Fumadora,>= 30 años,3.15
+No,19,115,Otra,No,0,No,No,0,3175,No Fumadora,< 20 años,3.17
+No,16,110,Otra,No,0,No,No,0,3175,No Fumadora,< 20 años,3.17
+No,21,110,Otra,Sí,0,No,Sí,0,3203,Fumadora,20-29 años,3.2
+No,30,153,Otra,No,0,No,No,0,3203,No Fumadora,>= 30 años,3.2
+No,20,103,Otra,No,0,No,No,0,3203,No Fumadora,20-29 años,3.2
+No,17,119,Otra,No,0,No,No,0,3225,No Fumadora,< 20 años,3.22
+No,17,119,Otra,No,0,No,No,0,3225,No Fumadora,< 20 años,3.22
+No,23,119,Otra,No,0,No,No,2,3232,No Fumadora,20-29 años,3.23
+No,24,110,Otra,No,0,No,No,0,3232,No Fumadora,20-29 años,3.23
+No,28,140,Blanca,No,0,No,No,0,3234,No Fumadora,20-29 años,3.23
+No,26,133,Otra,Sí,2,No,No,0,3260,Fumadora,20-29 años,3.26
+No,20,169,Otra,No,1,No,Sí,1,3274,No Fumadora,20-29 años,3.27
+No,24,115,Otra,No,0,No,No,2,3274,No Fumadora,20-29 años,3.27
+No,28,250,Otra,Sí,0,No,No,6,3303,Fumadora,20-29 años,3.3
+No,20,141,Blanca,No,2,No,Sí,1,3317,No Fumadora,20-29 años,3.32
+No,22,158,Afroamericana,No,1,No,No,2,3317,No Fumadora,20-29 años,3.32
+No,22,112,Blanca,Sí,2,No,No,0,3317,Fumadora,20-29 años,3.32
+No,31,150,Otra,Sí,0,No,No,2,3321,Fumadora,>= 30 años,3.32
+No,23,115,Otra,Sí,0,No,No,1,3331,Fumadora,20-29 años,3.33
+No,16,112,Afroamericana,No,0,No,No,0,3374,No Fumadora,< 20 años,3.37
+No,16,135,Blanca,Sí,0,No,No,0,3374,Fumadora,< 20 años,3.37
+No,18,229,Afroamericana,No,0,No,No,0,3402,No Fumadora,< 20 años,3.4
+No,25,140,Blanca,No,0,No,No,1,3416,No Fumadora,20-29 años,3.42
+No,32,134,Blanca,Sí,1,No,No,4,3430,Fumadora,>= 30 años,3.43
+No,20,121,Afroamericana,Sí,0,No,No,0,3444,Fumadora,20-29 años,3.44
+No,23,190,Blanca,No,0,No,No,0,3459,No Fumadora,20-29 años,3.46
+No,22,131,Blanca,No,0,No,No,1,3460,No Fumadora,20-29 años,3.46
+No,32,170,Blanca,No,0,No,No,0,3473,No Fumadora,>= 30 años,3.47
+No,30,110,Otra,No,0,No,No,0,3544,No Fumadora,>= 30 años,3.54
+No,20,127,Otra,No,0,No,No,0,3487,No Fumadora,20-29 años,3.49
+No,23,123,Otra,No,0,No,No,0,3544,No Fumadora,20-29 años,3.54
+No,17,120,Otra,Sí,0,No,No,0,3572,Fumadora,< 20 años,3.57
+No,19,105,Otra,No,0,No,No,0,3572,No Fumadora,< 20 años,3.57
+No,23,130,Blanca,No,0,No,No,0,3586,No Fumadora,20-29 años,3.59
+No,36,175,Blanca,No,0,No,No,0,3600,No Fumadora,>= 30 años,3.6
+No,22,125,Blanca,No,0,No,No,1,3614,No Fumadora,20-29 años,3.61
+No,24,133,Blanca,No,0,No,No,0,3614,No Fumadora,20-29 años,3.61
+No,21,134,Otra,No,0,No,No,2,3629,No Fumadora,20-29 años,3.63
+No,19,235,Blanca,Sí,0,Sí,No,0,3629,Fumadora,< 20 años,3.63
+No,25,95,Blanca,Sí,3,No,Sí,0,3637,Fumadora,20-29 años,3.64
+No,16,135,Blanca,Sí,0,No,No,0,3643,Fumadora,< 20 años,3.64
+No,29,135,Blanca,No,0,No,No,1,3651,No Fumadora,20-29 años,3.65
+No,29,154,Blanca,No,0,No,No,1,3651,No Fumadora,20-29 años,3.65
+No,19,147,Blanca,Sí,0,No,No,0,3651,Fumadora,< 20 años,3.65
+No,19,147,Blanca,Sí,0,No,No,0,3651,Fumadora,< 20 años,3.65
+No,30,137,Blanca,No,0,No,No,1,3699,No Fumadora,>= 30 años,3.7
+No,24,110,Blanca,No,0,No,No,1,3728,No Fumadora,20-29 años,3.73
+No,19,184,Blanca,Sí,0,Sí,No,0,3756,Fumadora,< 20 años,3.76
+No,24,110,Otra,No,1,No,No,0,3770,No Fumadora,20-29 años,3.77
+No,23,110,Blanca,No,0,No,No,1,3770,No Fumadora,20-29 años,3.77
+No,20,120,Otra,No,0,No,No,0,3770,No Fumadora,20-29 años,3.77
+No,25,241,Afroamericana,No,0,Sí,No,0,3790,No Fumadora,20-29 años,3.79
+No,30,112,Blanca,No,0,No,No,1,3799,No Fumadora,>= 30 años,3.8
+No,22,169,Blanca,No,0,No,No,0,3827,No Fumadora,20-29 años,3.83
+No,18,120,Blanca,Sí,0,No,No,2,3856,Fumadora,< 20 años,3.86
+No,16,170,Afroamericana,No,0,No,No,4,3860,No Fumadora,< 20 años,3.86
+No,32,186,Blanca,No,0,No,No,2,3860,No Fumadora,>= 30 años,3.86
+No,18,120,Otra,No,0,No,No,1,3884,No Fumadora,< 20 años,3.88
+No,29,130,Blanca,Sí,0,No,No,2,3884,Fumadora,20-29 años,3.88
+No,33,117,Blanca,No,0,No,Sí,1,3912,No Fumadora,>= 30 años,3.91
+No,20,170,Blanca,Sí,0,No,No,0,3940,Fumadora,20-29 años,3.94
+No,28,134,Otra,No,0,No,No,1,3941,No Fumadora,20-29 años,3.94
+No,14,135,Blanca,No,0,No,No,0,3941,No Fumadora,< 20 años,3.94
+No,28,130,Otra,No,0,No,No,0,3969,No Fumadora,20-29 años,3.97
+No,25,120,Blanca,No,0,No,No,2,3983,No Fumadora,20-29 años,3.98
+No,16,95,Otra,No,0,No,No,1,3997,No Fumadora,< 20 años,4
+No,20,158,Blanca,No,0,No,No,1,3997,No Fumadora,20-29 años,4
+No,26,160,Otra,No,0,No,No,0,4054,No Fumadora,20-29 años,4.05
+No,21,115,Blanca,No,0,No,No,1,4054,No Fumadora,20-29 años,4.05
+No,22,129,Blanca,No,0,No,No,0,4111,No Fumadora,20-29 años,4.11
+No,25,130,Blanca,No,0,No,No,2,4153,No Fumadora,20-29 años,4.15
+No,31,120,Blanca,No,0,No,No,2,4167,No Fumadora,>= 30 años,4.17
+No,35,170,Blanca,No,1,No,No,1,4174,No Fumadora,>= 30 años,4.17
+No,19,120,Blanca,Sí,0,No,No,0,4238,Fumadora,< 20 años,4.24
+No,24,116,Blanca,No,0,No,No,1,4593,No Fumadora,20-29 años,4.59
+No,45,123,Blanca,No,0,No,No,1,4990,No Fumadora,>= 30 años,4.99
+Sí,28,120,Otra,Sí,1,No,Sí,0,709,Fumadora,20-29 años,0.71
+Sí,29,130,Blanca,No,0,No,Sí,2,1021,No Fumadora,20-29 años,1.02
+Sí,34,187,Afroamericana,Sí,0,Sí,No,0,1135,Fumadora,>= 30 años,1.14
+Sí,25,105,Otra,No,1,Sí,No,0,1330,No Fumadora,20-29 años,1.33
+Sí,25,85,Otra,No,0,No,Sí,0,1474,No Fumadora,20-29 años,1.47
+Sí,27,150,Otra,No,0,No,No,0,1588,No Fumadora,20-29 años,1.59
+Sí,23,97,Otra,No,0,No,Sí,1,1588,No Fumadora,20-29 años,1.59
+Sí,24,128,Afroamericana,No,1,No,No,1,1701,No Fumadora,20-29 años,1.7
+Sí,24,132,Otra,No,0,Sí,No,0,1729,No Fumadora,20-29 años,1.73
+Sí,21,165,Blanca,Sí,0,Sí,No,1,1790,Fumadora,20-29 años,1.79
+Sí,32,105,Blanca,Sí,0,No,No,0,1818,Fumadora,>= 30 años,1.82
+Sí,19,91,Blanca,Sí,2,No,Sí,0,1885,Fumadora,< 20 años,1.89
+Sí,25,115,Otra,No,0,No,No,0,1893,No Fumadora,20-29 años,1.89
+Sí,16,130,Otra,No,0,No,No,1,1899,No Fumadora,< 20 años,1.9
+Sí,25,92,Blanca,Sí,0,No,No,0,1928,Fumadora,20-29 años,1.93
+Sí,20,150,Blanca,Sí,0,No,No,2,1928,Fumadora,20-29 años,1.93
+Sí,21,200,Afroamericana,No,0,No,Sí,2,1928,No Fumadora,20-29 años,1.93
+Sí,24,155,Blanca,Sí,1,No,No,0,1936,Fumadora,20-29 años,1.94
+Sí,21,103,Otra,No,0,No,No,0,1970,No Fumadora,20-29 años,1.97
+Sí,20,125,Otra,No,0,No,Sí,0,2055,No Fumadora,20-29 años,2.06
+Sí,25,89,Otra,No,2,No,No,1,2055,No Fumadora,20-29 años,2.06
+Sí,19,102,Blanca,No,0,No,No,2,2082,No Fumadora,< 20 años,2.08
+Sí,19,112,Blanca,Sí,0,No,Sí,0,2084,Fumadora,< 20 años,2.08
+Sí,26,117,Blanca,Sí,1,No,No,0,2084,Fumadora,20-29 años,2.08
+Sí,24,138,Blanca,No,0,No,No,0,2100,No Fumadora,20-29 años,2.1
+Sí,17,130,Otra,Sí,1,No,Sí,0,2125,Fumadora,< 20 años,2.12
+Sí,20,120,Afroamericana,Sí,0,No,No,3,2126,Fumadora,20-29 años,2.13
+Sí,22,130,Blanca,Sí,1,No,Sí,1,2187,Fumadora,20-29 años,2.19
+Sí,27,130,Afroamericana,No,0,No,Sí,0,2187,No Fumadora,20-29 años,2.19
+Sí,20,80,Otra,Sí,0,No,Sí,0,2211,Fumadora,20-29 años,2.21
+Sí,17,110,Blanca,Sí,0,No,No,0,2225,Fumadora,< 20 años,2.22
+Sí,25,105,Otra,No,1,No,No,1,2240,No Fumadora,20-29 años,2.24
+Sí,20,109,Otra,No,0,No,No,0,2240,No Fumadora,20-29 años,2.24
+Sí,18,148,Otra,No,0,No,No,0,2282,No Fumadora,< 20 años,2.28
+Sí,18,110,Afroamericana,Sí,1,No,No,0,2296,Fumadora,< 20 años,2.3
+Sí,20,121,Blanca,Sí,1,No,Sí,0,2296,Fumadora,20-29 años,2.3
+Sí,21,100,Otra,No,1,No,No,4,2301,No Fumadora,20-29 años,2.3
+Sí,26,96,Otra,No,0,No,No,0,2325,No Fumadora,20-29 años,2.33
+Sí,31,102,Blanca,Sí,1,No,No,1,2353,Fumadora,>= 30 años,2.35
+Sí,15,110,Blanca,No,0,No,No,0,2353,No Fumadora,< 20 años,2.35
+Sí,23,187,Afroamericana,Sí,0,No,No,1,2367,Fumadora,20-29 años,2.37
+Sí,20,122,Afroamericana,Sí,0,No,No,0,2381,Fumadora,20-29 años,2.38
+Sí,24,105,Afroamericana,Sí,0,No,No,0,2381,Fumadora,20-29 años,2.38
+Sí,15,115,Otra,No,0,No,Sí,0,2381,No Fumadora,< 20 años,2.38
+Sí,23,120,Otra,No,0,No,No,0,2410,No Fumadora,20-29 años,2.41
+Sí,30,142,Blanca,Sí,1,No,No,0,2410,Fumadora,>= 30 años,2.41
+Sí,22,130,Blanca,Sí,0,No,No,1,2410,Fumadora,20-29 años,2.41
+Sí,17,120,Blanca,Sí,0,No,No,3,2414,Fumadora,< 20 años,2.41
+Sí,23,110,Blanca,Sí,1,No,No,0,2424,Fumadora,20-29 años,2.42
+Sí,17,120,Afroamericana,No,0,No,No,2,2438,No Fumadora,< 20 años,2.44
+Sí,26,154,Otra,No,1,Sí,No,1,2442,No Fumadora,20-29 años,2.44
+Sí,20,105,Otra,No,0,No,No,3,2450,No Fumadora,20-29 años,2.45
+Sí,26,190,Blanca,Sí,0,No,No,0,2466,Fumadora,20-29 años,2.47
+Sí,14,101,Otra,Sí,1,No,No,0,2466,Fumadora,< 20 años,2.47
+Sí,28,95,Blanca,Sí,0,No,No,2,2466,Fumadora,20-29 años,2.47
+Sí,14,100,Otra,No,0,No,No,2,2495,No Fumadora,< 20 años,2.5
+Sí,23,94,Otra,Sí,0,No,No,0,2495,Fumadora,20-29 años,2.5
+Sí,17,142,Afroamericana,No,0,Sí,No,0,2495,No Fumadora,< 20 años,2.5
+Sí,21,130,Blanca,Sí,0,Sí,No,3,2495,Fumadora,20-29 años,2.5
